@@ -1,1 +1,0 @@
-Some kinda' license info
